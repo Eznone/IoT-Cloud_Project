@@ -1,0 +1,4 @@
+# Dependencies for iot_node.py (local MQTT control node + Sense HAT)
+paho-mqtt
+python-dotenv
+sense-hat
